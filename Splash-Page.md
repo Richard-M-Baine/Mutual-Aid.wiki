@@ -39,3 +39,8 @@ this will be beneficial in case a person is not comfortable sharing some details
 
 [scorecard] https://docs.google.com/spreadsheets/d/1Mme9FICYm8-np6uyO4AM5U6aXSuTEPuZh6sMCuF47ug/edit#gid=1641470334
 
+
+# contact information
+
+[github repo link] https://github.com/Richard-M-Baine/Mutual-Aid
+
