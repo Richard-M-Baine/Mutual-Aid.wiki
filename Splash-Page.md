@@ -44,3 +44,5 @@ this will be beneficial in case a person is not comfortable sharing some details
 
 [github repo link] https://github.com/Richard-M-Baine/Mutual-Aid
 
+Email: [richardbaine@gmail.com](richardbaine@gmail.com)
+
