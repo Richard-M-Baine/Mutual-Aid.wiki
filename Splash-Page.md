@@ -2,7 +2,7 @@ Welcome to the Mutual-Aid wiki!
 
 # About the site
 
-The goal of this project is to develop a framework that can be used to allow people to engage in volunteer services and directly help individuals who request those services.  This process of "people helping people" can be compared to traditional charities, government social services, or faith based groups, which although incredibly important, can at times act as a barrier or gatekeeper.  In this situation someone can request food assistance and a person, for example who has a backyard garden,  can communicate directly with each other.  The wireframe and inspiration comes from goFundMe.  The exception being that instead of raising money the person is asking for help and / or is volunteering to help.  
+The goal of this project is to develop a framework that can be used to allow people to engage in volunteer services and directly help individuals who request those services.  This process of "people helping people" can be compared to traditional charities, government social services, or faith based groups, which although incredibly important, can at times act as a barrier or gatekeeper.  In this situation someone who requests food assistance and a person, for example who has a backyard garden,  can communicate directly with each other.  The wireframe and inspiration comes from goFundMe.  The exception being that instead of raising money the person is asking for help and / or is volunteering to help.  
 
 
 
