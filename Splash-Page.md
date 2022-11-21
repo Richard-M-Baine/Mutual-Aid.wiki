@@ -18,7 +18,7 @@ this is the request from an individual for assistance
 
 3- Groups - Create Read Delete
 
-This is sort of an "advertisement" by either an individual or an established charity.  For example a food bank or an individual that is offering to transport someone to a medical appointment.  User's will be encouraged to search for open help before posting a request of their own. 
+This is sort of an "advertisement" by either an individual or an established charity.  For example a food bank or an individual that is offering to transport someone to a medical appointment.  User's will be encouraged to search for open help before posting a request of their own.
 
 4- bonus features
 
