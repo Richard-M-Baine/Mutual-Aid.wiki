@@ -1,4 +1,4 @@
-Welcome to the Mutual-Aid wiki!
+
 
 Welcome to the Mutual-Aid wiki!
 
