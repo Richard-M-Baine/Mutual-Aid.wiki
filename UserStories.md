@@ -16,17 +16,23 @@ If I am not logged on I can go to /login and login with my email and password.  
 
 # groups / charities 
 
-4- As a director / volunteer for a food bank I can post information regarding the services we offer.  This will be available via the /service route.  I will have to sign in as an individual for this to happen.  The display will be different compared to a request a user submits but is also fully editable and can be deleted at will (CRUD).    
+4- As a director / volunteer for a food bank I can post information regarding the services we offer.  This will be available via the /service route.  I will have to sign in as an individual for this to happen.  The display will be different compared to a request a user submits but is also fully editable and can be deleted at will (CRUD for groups).    
 
 
-bonus features --- will be edited I can almost guarantee it
+# messaging (bonus feature one)
 
 5 - as a volunteer who signed up the same way as in part 1 I can message the person stating that I am going grocery shopping myself and have no problem picking things up.  This is via /message/requestId (Read and Create).
 
 6- as the requestee I can give my address (I only gave the town) and state that I will pay in cash / zelle for the cost of groceries and maybe 5 dollars in gas.  (There will be no for profit transactions as per user agreement). (Read and Create)
 
-7- "karma feature" both sides can submit positive "karma" sort of like in reddit which help weed out bad individuals. --- possible
+#karma
+
+7- "karma feature" both sides can submit positive "karma" sort of like in reddit which help weed out bad individuals
+
+# google maps api 
 
 8- as the volunteer I can use google maps api to search by distance for opportunities.  
+
+# basic search 
 
 9- as the volunteer / requestee I can search for requests and / or groups        
