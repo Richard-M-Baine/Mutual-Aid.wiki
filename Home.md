@@ -10,6 +10,8 @@ Compared to the charity model, in mutual aid someone who requests food assistanc
  
 The code can be used freely and altered for people setting up similar concepts in their neck of the woods under the condition that they / other individuals do not profit from it and use it solely for altruistic purposes.  I am always interested in collaborating with such projects.   
 
+[Database schema and Backend Routes](https://github.com/Richard-M-Baine/Mutual-Aid/wiki/database-Schema)
+
 
 # contact information
 
