@@ -62,14 +62,23 @@ output
 
 {
   "about": "Drop In food pantry.  Also offer help regarding clothing, household goods, and housing assistance.", 
+
   "created_at": "Tue, 22 Nov 2022 19:21:16 GMT", 
+
   "founder": 1, 
+
   "id": 1, 
+
   "locationID": 1, 
+
   "name": "Seeds of Service", 
+
   "private": true, 
+
   "purpose": "youth and family assistance", 
+
   "updated_at": "Tue, 22 Nov 2022 19:21:16 GMT"
+
 }
 
 
