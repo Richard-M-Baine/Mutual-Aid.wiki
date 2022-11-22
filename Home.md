@@ -10,7 +10,16 @@ Compared to the charity model, in mutual aid someone who requests food assistanc
  
 The code can be used freely and altered for people setting up similar concepts in their neck of the woods under the condition that they / other individuals do not profit from it and use it solely for altruistic purposes.  I am always interested in collaborating with such projects.   
 
-[Database schema and Backend Routes](https://github.com/Richard-M-Baine/Mutual-Aid/wiki/database-Schema)
+## [MVP and bonus Features List ](https://github.com/Richard-M-Baine/Mutual-Aid/wiki/MVP-and-bonus-Features-List)
+
+## [Database schema and Backend Routes](https://github.com/Richard-M-Baine/Mutual-Aid/wiki/database-Schema)
+
+## [examples from cloned site](https://github.com/Richard-M-Baine/Mutual-Aid/wiki/screenshots-of-cloned-site)`
+
+## [wireframe examples](https://github.com/Richard-M-Baine/Mutual-Aid/wiki/Wireframe-examples)
+
+##[user stories](https://github.com/Richard-M-Baine/Mutual-Aid/wiki/UserStories)
+
 
 
 # contact information
