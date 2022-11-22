@@ -44,14 +44,6 @@ this will be beneficial in case a person is not comfortable sharing some details
 7- Some sort of auto check in feature that will automatically delete a page if the poster does not respond to an email once every six months. 
 
 
-# backend database
-
-![schema1 0](https://user-images.githubusercontent.com/65372382/203174691-8c5adbd9-3f67-48a4-96ce-d77edfed34ea.PNG)
-
-# for instructor use only
-
-[scorecard] https://docs.google.com/spreadsheets/d/1Mme9FICYm8-np6uyO4AM5U6aXSuTEPuZh6sMCuF47ug/edit#gid=1641470334
-
 
 # contact information
 
