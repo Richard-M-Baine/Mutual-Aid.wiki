@@ -1,8 +1,10 @@
 # Sign Up / Basic authentication
 
-     I am a disabled individual who is unable to easily leave the house.  I wish to be able to signup an account that has basic user authentication (ie password) protection. I will be able to enter in a username, email, and password. 
+I am a disabled individual who is unable to easily leave the house.  
+I wish to be able to signup an account that has basic user authentication (ie password) protection. 
+I will be able to enter in a username, email, and password. 
 
-     If I am not logged on I can go to /login and login with my email and password.  If I am not signed up I can go to /signup and sign in.  I will be redirected to /home if I am logged in and attempt to do either. Validations will appear if I fail to enter in data correctly. 
+If I am not logged on I can go to /login and login with my email and password.  If I am not signed up I can go to /signup and sign in.  I will be redirected to /home if I am logged in and attempt to do either. Validations will appear if I fail to enter in data correctly. 
 
 # non logged in individuals
 
