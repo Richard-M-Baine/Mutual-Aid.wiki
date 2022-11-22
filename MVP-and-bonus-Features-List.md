@@ -8,7 +8,7 @@
 * Logged out users are redirected to the Splash page
 * Users that aren't logged in can only access the Splash page that contains the Login/Sign up features
 
-2- Requests - Full Crud
+## Requests - Full Crud
 
 Read- Anyone can read requests it might motivate them to sign up to help or put in a request of their own.  This mimics the cloned site. 
 
@@ -18,7 +18,7 @@ Update-  Signed in users can edit their form through a one part form.  Evidence 
 
 Delete- Signed in users can delete their requests via the edit site. 
 
-3- Groups - Full Crud
+## Groups - Full Crud
 
 Read-  Anyone can get an updated list of organizations that posted in their region.
 
