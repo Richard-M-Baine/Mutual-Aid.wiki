@@ -29,11 +29,11 @@ Update- a signed in user can update their form via a one part form similar to th
 Delete- a signed in user can delete their form.  
 
  
-## messaging 
+## Messaging Full CRUD
 
-allowing individuals to help each other directly is the point of the site!  There will be Create Read, Update and Delete. 
+Allowing individuals to help each other directly is the point of the site!  There will be Create Read, Update and Delete. 
 
-## google maps API 
+## Google Maps API 
 
 *  To help with routing and directions directly from the page.  
 *  It can also be used to search by distance. 
