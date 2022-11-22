@@ -61,6 +61,7 @@ full url /api/groups/:id
 output 
 
 {
+
   "about": "Drop In food pantry.  Also offer help regarding clothing, household goods, and housing assistance.", 
 
   "created_at": "Tue, 22 Nov 2022 19:21:16 GMT", 
