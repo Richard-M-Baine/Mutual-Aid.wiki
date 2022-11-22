@@ -45,5 +45,9 @@ allowing individuals to help each other directly is the point of the site!
 
 ### Traditional search by requests and / or groups. 
 
+* basic search features for requests and groups. Tags and keywords might be later added. 
+
 ### Auto check in feature that will automatically delete a page if the poster does not respond to an email once every six months. 
+
+* many similar sites to this do exist scattered throughout the country.  A lot of links, however, are out of date and some no longer function!
 
