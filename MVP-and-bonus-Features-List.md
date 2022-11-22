@@ -29,12 +29,7 @@ Update- a signed in user can update their form via a one part form similar to th
 Delete- a signed in user can delete their form.  
 
  
-
-# bonus features
-
 ## messaging 
-
-
 
 allowing individuals to help each other directly is the point of the site!  There will be Create Read and Delete. 
 
@@ -44,6 +39,9 @@ allowing individuals to help each other directly is the point of the site!  Ther
 *  It can also be used to search by distance. 
 *  This will be especially useful if an app / phone version is later developed. 
 
+
+Bonus Features 
+
 ### Traditional search by requests and / or groups. 
 
 * basic search features for requests and groups. Tags and keywords might be later added. 
@@ -51,6 +49,7 @@ allowing individuals to help each other directly is the point of the site!  Ther
 ### Auto check in feature that will automatically delete a page if the poster does not respond to an email once every six months. 
 
 * many similar sites to this do exist scattered throughout the country.  A lot of links, however, are out of date and some no longer function!
+
 
 ## SWOT analysis 
 
