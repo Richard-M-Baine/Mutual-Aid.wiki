@@ -25,7 +25,7 @@ Users that aren't logged in can only access the Splash page that contains the Lo
 2- Requests - Full Crud
 
 
-this is the request from an individual for assistance
+this is the request from an individual for assistance.  A simple, yet elegant, interface will guide the user how to make a request.  An "edit" request page can be used to edit and delete the task.  
 
 3- Groups - Full Crud
 
