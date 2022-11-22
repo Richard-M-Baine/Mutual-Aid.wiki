@@ -40,7 +40,7 @@ allowing individuals to help each other directly is the point of the site!  Ther
 *  This will be especially useful if an app / phone version is later developed. 
 
 
-Bonus Features 
+## Bonus Features 
 
 ### Traditional search by requests and / or groups. 
 
