@@ -54,7 +54,7 @@ allowing individuals to help each other directly is the point of the site!  Ther
 
 ## SWOT analysis 
 
-There are a few websites offering mutual aid scattered throughout the site.  None, however, offer user auth or allow messaging between people.  This is largely linked to a contact form in which I only got a single response from 5 + attempts to contact people in the state.  This was an attempt on my part to find advice toward implementing the site.  The messaging feature and user auth will allow the site to function even if I am later burnt out / busy with other projects. 
+There are a few websites offering mutual aid scattered throughout the site.  None, however, offer user auth or allow messaging between people.  Communication is soley through a contact form in which I only got a single response from 5 + attempts to contact people in the state.  This was an attempt on my part to find advice toward implementing the site.  The messaging feature and user auth will allow the site to function even if I am later burnt out / busy with other projects. 
 
 the goal is to to keep the site "functional" with up to date information even if I am not available for extended periods of time. 
 
