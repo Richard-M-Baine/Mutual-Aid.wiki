@@ -13,20 +13,25 @@ The code can be used freely and altered for people setting up similar concepts i
 
 
      
-# CRUD FEATURES
+# Minimum Viable Product
 
 1- User Authentication
+Users can sign up, log in, and log out
+Users can use a demo log in to try the site (will be deleted after product is graded)
+When logging out, users are redirected to the Splash Page
+Logged out users are redirected to the Splash page
+Users that aren't logged in can only access the Splash page that contains the Login/Sign up features
 
 2- Requests - Full Crud
 
 
 this is the request from an individual for assistance
 
-3- Groups - Create Read Delete
+3- Groups - Full Crud
 
 This is sort of an "advertisement" by either an individual or an established charity.  For example a food bank or an individual that is offering to transport someone to a medical appointment.  User's will be encouraged to search for open help before posting a request of their own.
 
-4- bonus features
+# bonus features
 
 messaging - create and read
 
