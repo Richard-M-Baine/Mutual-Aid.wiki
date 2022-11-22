@@ -1,8 +1,6 @@
+# Welcome to the Mutual Aid Wiki!
 
-
-Welcome to the Mutual-Aid wiki!
-
-# About the site
+## About the site
 
 The goal of this project is to develop a framework that can be used to allow people to engage in volunteer services and directly help individuals who request those services.  This process of "people helping people" can be compared to traditional charities, government social services, or faith based groups, which although incredibly important, can at times act as a barrier or gatekeeper. 
     
