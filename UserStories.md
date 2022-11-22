@@ -27,7 +27,7 @@ If I am not logged on I can go to /login and login with my email and password.  
 
 # karma
 
-7- "karma feature" both sides can submit positive "karma" sort of like in reddit which help weed out bad individuals
+7- "karma feature" both sides can submit positive "karma" sort of like in reddit which help weed out bad individuals.  Edit and Read (starts at 0). 
 
 # google maps api 
 
