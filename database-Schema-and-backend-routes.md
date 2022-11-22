@@ -20,7 +20,7 @@ full url /api/groups/all
 
 example output
 
-{
+`{
   "groups": [
     {
       "about": "Drop In food pantry.  Also offer help regarding clothing, household goods, and housing assistance.", 
@@ -56,7 +56,7 @@ example output
       "updated_at": "Tue, 22 Nov 2022 19:21:16 GMT"
     }
   ]
-}
+}`
 
 
 
