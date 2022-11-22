@@ -18,7 +18,7 @@ The code can be used freely and altered for people setting up similar concepts i
 
 ## [wireframe examples](https://github.com/Richard-M-Baine/Mutual-Aid/wiki/Wireframe-examples)
 
-##[user stories](https://github.com/Richard-M-Baine/Mutual-Aid/wiki/UserStories)
+## [user stories](https://github.com/Richard-M-Baine/Mutual-Aid/wiki/UserStories)
 
 
 
