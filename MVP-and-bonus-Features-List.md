@@ -43,7 +43,7 @@ allowing individuals to help each other directly is the point of the site!
 *  To help with routing and directions directly from the page.  
 *  It can also be used to search by distance. 
 
-## Traditional search by requests and / or groups. 
+### Traditional search by requests and / or groups. 
 
-## Auto check in feature that will automatically delete a page if the poster does not respond to an email once every six months. 
+### Auto check in feature that will automatically delete a page if the poster does not respond to an email once every six months. 
 
