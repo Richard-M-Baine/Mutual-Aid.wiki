@@ -36,12 +36,13 @@ Delete- a signed in user can delete their form.
 
 
 
-allowing individuals to help each other directly is the point of the site!
+allowing individuals to help each other directly is the point of the site!  There will be Create Read and Delete. 
 
 ## google maps API 
 
 *  To help with routing and directions directly from the page.  
 *  It can also be used to search by distance. 
+*  This will be especially useful if an app / phone version is later developed. 
 
 ### Traditional search by requests and / or groups. 
 
