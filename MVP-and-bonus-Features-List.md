@@ -39,6 +39,9 @@ allowing individuals to help each other directly is the point of the site!  Ther
 *  It can also be used to search by distance. 
 *  This will be especially useful if an app / phone version is later developed. 
 
+### Crud Features
+Create Read Update and Delete routes.  This would be especially useful for an app / phone version. 
+
 
 ## Bonus Features 
 
