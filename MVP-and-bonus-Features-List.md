@@ -54,5 +54,5 @@ allowing individuals to help each other directly is the point of the site!  Ther
 
 ### swat analysis 
 
-      There are a few websites offering mutual aid scattered throughout the site.  None, however, offer user auth or allow messaging between people.  This is largely linked to a contact form in which I only got a single response from 5 + attempts to contact people in the state.  This was an attempt on my part to find advice toward implementing the site.  The messaging feature and user auth will allow the site to function even if I am later burnt out / busy with other projects. 
+There are a few websites offering mutual aid scattered throughout the site.  None, however, offer user auth or allow messaging between people.  This is largely linked to a contact form in which I only got a single response from 5 + attempts to contact people in the state.  This was an attempt on my part to find advice toward implementing the site.  The messaging feature and user auth will allow the site to function even if I am later burnt out / busy with other projects. 
 
