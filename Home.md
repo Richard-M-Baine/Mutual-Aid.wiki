@@ -14,11 +14,11 @@ The code can be used freely and altered for people setting up similar concepts i
 
 ## [Database schema and Backend Routes](https://github.com/Richard-M-Baine/Mutual-Aid/wiki/database-Schema)
 
-## [examples from cloned site](https://github.com/Richard-M-Baine/Mutual-Aid/wiki/screenshots-of-cloned-site)`
+## [Examples from cloned site](https://github.com/Richard-M-Baine/Mutual-Aid/wiki/screenshots-of-cloned-site)`
 
-## [wireframe examples](https://github.com/Richard-M-Baine/Mutual-Aid/wiki/Wireframe-examples)
+## [Wireframe examples](https://github.com/Richard-M-Baine/Mutual-Aid/wiki/Wireframe-examples)
 
-## [user stories](https://github.com/Richard-M-Baine/Mutual-Aid/wiki/UserStories)
+## [User stories](https://github.com/Richard-M-Baine/Mutual-Aid/wiki/UserStories)
 
 
 
