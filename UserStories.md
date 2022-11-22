@@ -25,7 +25,7 @@ If I am not logged on I can go to /login and login with my email and password.  
 
 6- as the requestee I can give my address (I only gave the town) and state that I will pay in cash / zelle for the cost of groceries and maybe 5 dollars in gas.  (There will be no for profit transactions as per user agreement). (Read and Create)
 
-#karma
+# karma
 
 7- "karma feature" both sides can submit positive "karma" sort of like in reddit which help weed out bad individuals
 
