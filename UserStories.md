@@ -8,15 +8,15 @@ If I am not logged on I can go to /login and login with my email and password.  
 
 # non logged in individuals
 
-2- As a non logged in user I can see information about local charities and requests for help (Read for Requests and Groups) .  In this aspect I can see the website as a whole but not be able to submit messages or post requests / advertisements. 
+2- As a non logged in user I will not be able to see any information posted by an individual.  This helps preserve a modicum of privacy from web scraping etc.  
 
 # posting a request for help
 
-3- As the individual in part 1, who successfully logged in,  I can request for someone to do my grocery shopping for me.  In a "text area" I can submit up to 2200 characters allowing me to explain as much or as little of my situation as I want.  This will be available via the /post route. The only data that will appear to the general public is my first name and the information I enter. I can also update this information and delete the request after it was fulfilled or whenever I choose to do so. (Create, Edit, Delete for requests) 
+3- As the individual in part 1, who successfully logged in,  I can request for someone to do my grocery shopping for me.  In a "text area" I can submit up to 2000 characters allowing me to explain as much or as little of my situation as I want.  This will be available via the /post route. The only data that will appear to the general public is the information I enter. I can also update this information and delete the request after it was fulfilled or whenever I choose to do so. (Create, Edit, Delete for requests) 
 
 # groups / charities 
 
-4- As a director / volunteer for a food bank I can post information regarding the services we offer.  This will be available via the /service route.  I will have to sign in as an individual for this to happen.  The display will be different compared to a request a user submits but is also fully editable and can be deleted at will (CRUD for groups).    
+4- As a director / volunteer for a food bank I can post information regarding the services we offer.  This will be available via the /service route.  I will have to sign in as an individual for this to happen.  The display will be in a different page compared to a request a user submits a request for help but is also fully editable and can be deleted at will (CRUD for groups).    
 
 
 # messaging (bonus feature one)
@@ -27,11 +27,11 @@ If I am not logged on I can go to /login and login with my email and password.  
 
 # karma
 
-7- "karma feature" both sides can submit positive "karma" sort of like in reddit which help weed out bad individuals.  Edit and Read (starts at 0). 
+7- "karma feature" both sides can submit positive "karma" similar to as in reddit which help weed out bad individuals.  Edit and Read (starts at 0). 
 
 # google maps api 
 
-8- as the volunteer I can use google maps api to search by distance for opportunities.  
+8- as a volunteer I can use google maps api to search by distance for opportunities.  As a person in need of assistance I can do the same thing to find charity listings near me.   
 
 # basic search 
 
