@@ -4,9 +4,9 @@
 
 The goal of this project is to develop a framework that can be used to allow people to engage in volunteer services and directly help individuals who request those services.  This process of "people helping people" can be compared to traditional charities, government social services, or faith based groups, which although incredibly important, can at times act as a barrier or gatekeeper. 
     
-Compared to the charity model, in mutual aid someone who requests food assistance and a person, for example who has a backyard garden,  can communicate directly with each other.  The wireframe and inspiration comes from goFundMe.  The exception being that instead of raising money the person is asking for help and / or is volunteering to help.  The seed data is from the Shore region of NJ (Ocean and Monmouth County) which the live site will be catering towards. 
+Compared to the charity model, in mutual aid someone who requests food assistance and a person, for example, who has a backyard garden,  can communicate directly with each other and exchange services.  The original design inspiration from the project was from GoFundMe, with original wireframes similar to the site.  Following the population of data, and resulting lessons learned, the finished product came off as original compared to a traditional "clone."  
  
-The code can be used freely and altered for people setting up similar concepts in their neck of the woods under the condition that they / other individuals do not profit from it and use it solely for altruistic purposes.  I am always interested in collaborating with such projects.   
+The code can be used freely and altered for people setting up similar concepts in their neck of the woods under the condition that they / other individuals do not profit from it, use it solely for altruistic purposes, and allow anyone to volunteer / request services.  I am always interested in collaborating with similar projects.   
 
 ## [MVP and bonus Features List ](https://github.com/Richard-M-Baine/Mutual-Aid/wiki/MVP-and-bonus-Features-List)
 
