@@ -1,10 +1,10 @@
-## creating a request
+## creating a request - please note finished product differs widely from original thought process. 
 
 
 ![create task page](https://user-images.githubusercontent.com/65372382/203192518-91f0c6b9-ff3d-4765-b9dc-f2d1a790c1bd.png)
 
 
-## landing page
+## landing page - was advised by a social worker to keep photos of people etc to a minimum for PII reasons / confidentiality.  I plan to eventually allow a user to post something to avoid it looking as if it is craigslist.  
 
 
 ![request page](https://user-images.githubusercontent.com/65372382/203187996-ddbedb6d-5563-422c-b357-f75881261b6c.png)
